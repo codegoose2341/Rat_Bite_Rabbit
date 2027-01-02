@@ -29,49 +29,49 @@ SPDX-License-Identifier: AGPL-3.0-or-later
   </Box>
 </ColorBox>
 
-## [color=#ba292c][bold]Warden[/bold][/color] Standard Operating Procedure
+## Warden Standard Operating Procedure
 
-## [bold]Directives[/bold]
+## Directives
 
 <ColorBox>
   <Box Orientation="Vertical">
-    **D1 — Department Security**
+    [bold]D1 — Department Security[/bold]
 
     Assure the security department, detainees/prisoners and the armory are maintained, secure and safe at all times.
 
-    **D2 — Parole Procedures**
+    [bold]D2 — Parole Procedures[/bold]
 
     Assure proper procedure for all parole requests and approvals.
 
-    **D3 — Armory Management**
+    [bold]D3 — Armory Management[/bold]
 
     Properly maintain allocation, stock and use of all armory assets.
   </Box>
 </ColorBox>
 
-## [bold]Privileges[/bold]
+## Privileges
 
 <ColorBox>
   <Box Orientation="Vertical">
-    **P1 — Long-Arm Restrictions**
+    [bold]P1 — Long-Arm Restrictions[/bold]
 
     Exception of alert-level-based long-arm restrictions.
 
-    **P2 — Sentencing Override**
+    [bold]P2 — Sentencing Override[/bold]
 
     Authorisation to override brig sentencing performed by security members below [color=#ba292c][bold]Warden[/bold][/color].
 
-    **P3 — Reduced Escalation Requirements**
+    [bold]P3 — Reduced Escalation Requirements[/bold]
 
     Reduction in escalation requirements within the security department. Hostile action performed within security can grant a valid DNR authorisation.
   </Box>
 </ColorBox>
 
-## [bold]Expectations[/bold]
+## Expectations
 
 <ColorBox>
   <Box Orientation="Vertical">
-    **E1 — Security Department Order**
+    [bold]E1 — Security Department Order[/bold]
 
     Maintain order within the security department.
 
@@ -80,13 +80,13 @@ SPDX-License-Identifier: AGPL-3.0-or-later
     - Proper storage of contraband.
     - Prevention of theft within the security department.
 
-    **E2 — Training and Guidance**
+    [bold]E2 — Training and Guidance[/bold]
 
     Provide training and advice to security officers and cadets to assure good standards.
 
     Failure to correct improper behaviour within the security department may lead to punishment falling upon [color=#ba292c][bold]Warden[/bold][/color].
 
-    **E3 — Sentencing and Prisoner Treatment**
+    [bold]E3 — Sentencing and Prisoner Treatment[/bold]
 
     Maintain reasonable and justifiable brig sentencing and prisoner treatment.
 
@@ -94,19 +94,21 @@ SPDX-License-Identifier: AGPL-3.0-or-later
   </Box>
 </ColorBox>
 
-## [bold]Sanctioned Prerogatives[/bold]
+## Sanctioned Prerogatives
 
 <ColorBox>
   <Box Orientation="Vertical">
-    **SP1 — Expedited DNR Authorisation**
+    [bold]SP1 — Expedited DNR Authorisation[/bold]
 
     Wardens are permitted to approve DNRs for highly dangerous criminals (brig time 30min+).
 
     This requires no approval, but the DNR must be faxxed as soon as possible to Central Command.
 
-    **SP2 — Unassigned**
+    [bold]SP2 — Unassigned[/bold]
 
-    **SP3 — Unassigned**
+    [bold]SP3 — Station Threat Emergency Justification[/bold]
+
+    All security personel are authorised to act as required to save the station from a catastophic threat, temporarily suspending SOP and in extreme cases Space-Law restrictions on actions or contraband useage.
   </Box>
 </ColorBox>
 

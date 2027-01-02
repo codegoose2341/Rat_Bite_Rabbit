@@ -3,55 +3,105 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 -->
 
 <Document>
-# Cadet SOP
+# Security Cadet SOP
 
 <ColorBox>
   <Box Orientation="Vertical">
-    [bold]Purpose Of SOP[/bold]
-    Your Standard Operating Procedure (SOP) is the defined Directives, Privileges & Expectations your position on the station is accompanied with, As well as any Sanctioned Prerogatives you may be capable of enacting.
+    [bold]Purpose of this SOP[/bold]
+
+    Your Standard Operating Procedure (SOP) is the defined Directives, Privileges & Expectations your position on the station is accompanied with, as well as any Sanctioned Prerogatives you may be capable of enacting.
+
+    [bold]Directives[/bold]
+
+    "Directives" in your SOP are the "hard-lines" that NT places on you. Disobedience of these Directives may result in a temporary or permanent role ban as well as demotion, dependant on severity and/or frequency.
+
+    [bold]Privileges[/bold]
+
+    "Privileges" in your SOP are the exceptions to space-law and post shift perma brig sentences granted to your assigned role. Misuse of these privileges may result in your demotion or imprisonment.
+
+    [bold]Expectations[/bold]
+
+    "Expectations" in your SOP are your role's expected duties and base-line standards throughout standard operation. Though exceptions are common within emergency scenarios, excessive deviation from these expectations may result in CR1 perma brig sentences (incompetence) as well as demotion.
+
+    [bold]Sanctioned Prerogatives[/bold]
+
+    "Sanctioned Prerogatives" in your SOP are special edicts your role can enact (usually by faxxing CC), and include functions such as: Post Shift Criminal Sentencing, promotions/demotions, Direct Communication with Central Command, Elevated Authority, Execution/DNR orders and Change of local station Space Law.
   </Box>
 </ColorBox>
 
-# "Directives" in your SOP are the "hard-lines" that NT places on you. 
-  
-Disobedience of these Directives may result in a temporary or permanent role ban as well as demotion, dependant on severity and/or frequency.
+## Warden Standard Operating Procedure
+
+## Directives
 
 <ColorBox>
   <Box Orientation="Vertical">
-    "Privileges" in your SOP are the exceptions to space-law and post shift perma brig sentences granted to your assigned role. 
-    Misuse of these privileges may result in your demotion or imprisonment.
+    [bold]D1 — Active Patrols[/bold]
+
+    Cadets must actively patrol assigned areas, respond to security requests and investigate minor disturbances throughout their shift.
+
+    [bold]D2 — Security Assistance[/bold]
+
+    Cadets must assist Security Officers with detainments, searches, investigations and departmental duties when required.
+
+    [bold]D3 — Departmental Readiness[/bold]
+
+    Cadets must maintain readiness by keeping their equipment in order, familiarising themselves with Security procedures and remaining available to respond to security incidents.
   </Box>
 </ColorBox>
-
-<ColorBox>
-  <Box Orientation="Vertical">
-    "Expectations" in your SOP are your role's expected duties and base-line standards throughout standard operation. 
-    Though exceptions are common within emergency scenarios, excessive deviation from these expectations may result in CR1 perma brig sentences(incompetence) as well as demotion.
-  </Box>
-</ColorBox>
-"Sanctioned Prerogatives" in your SOP are special edicts your role can enact (Usually by faxxing CC), and include functions such as: Post Shift Criminal Sentencing, promotions/demotions, Direct Communication with Central Command, Elevated Authority, Execution/DNR orders and Change of local station Space Law.
-  
-
-## [color=#ba292c][bold]Security Cadet[/bold][/color] Standard Operating Procedure 
-
-## Directives 
-D1: 
-D2:
-D3:
 
 ## Privileges
-P1:
-P2:
-P3:
+
+<ColorBox>
+  <Box Orientation="Vertical">
+    [bold]P1 — Detainment and Searches[/bold]
+
+    Cadets are permitted to perform searches, detainments and evidence collection. Cadets are not permitted to perform sentencing.
+
+    [bold]P2 — Departmental Access[/bold]
+
+    Cadets are permitted access to Security facilities and equipment necessary for their duties, subject to alert-level-based restrictions.
+
+    [bold]P3 — Training and Development[/bold]
+
+    Cadets are entitled to training and guidance from experienced Security personnel to develop their competency.
+  </Box>
+</ColorBox>
 
 ## Expectations
-E1:
-E2:
-E3:
 
-## Sanctioned Prerogatives 
-SP1:
-SP2:
-SP3:
+<ColorBox>
+  <Box Orientation="Vertical">
+    [bold]E1 — Professional Conduct[/bold]
+
+    Maintain professionalism, exercise restraint and treat station personnel and detainees with basic respect.
+
+    [bold]E2 — Active Learning[/bold]
+
+    Actively participate in training and develop competency in searches, detainment, prisoner handling and Security procedures.
+
+    [bold]E3 — Assistance and Communication[/bold]
+
+    Assist Security personnel, report suspicious activity and maintain communication with supervising officers when necessary.
+
+  </Box>
+</ColorBox>
+
+## Sanctioned Prerogatives
+
+<ColorBox>
+  <Box Orientation="Vertical">
+    [bold]SP1 — Emergency Sentencing Restriction Bypass[/bold]
+
+    Cadet's are authorised to perform sentencing in emergency situations, such as complete abscence of higher ranking security personel. This authority still leaves the cadet to punishment for incorrect sentencing.
+
+    [bold]SP2 — Security Authority[/bold]
+
+    Cadets are permitted and authorised to give and enforce reasonable/legal orders to all other crew. This does not apply to members of command.
+
+    [bold]SP3 — Station Threat Emergency Justification[/bold]
+
+    All security personel are authorised to act as required to save the station from a catastophic threat, temporarily suspending SOP and in extreme cases Space-Law restrictions on actions or contraband useage.
+  </Box>
+</ColorBox>
 
 </Document>
