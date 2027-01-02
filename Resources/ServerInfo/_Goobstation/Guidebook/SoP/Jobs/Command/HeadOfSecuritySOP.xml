@@ -3,53 +3,120 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 -->
 
 <Document>
-# Head of Security (HOS) SOP
-This is the list of procedures, responsibilities, and duties of the [color=#1b67a5][bold]Head of Security[/bold][/color] of this station.
+# Head Of Security SOP
 
 <ColorBox>
-  <Box>
-    For the purposes of Alert Escalation: Treat higher alerts as if they are still on the previous alert level. (Yellow Alert is Blue Alert if it was Blue Alert prior.) Furthermore, treat Delta, Gamma, Epsilon, and Violet Alert as Red Alert.
+  <Box Orientation="Vertical">
+    [bold]Purpose of this SOP[/bold]
+
+    Your Standard Operating Procedure (SOP) is the defined Directives, Privileges & Expectations your position on the station is accompanied with, as well as any Sanctioned Prerogatives you may be capable of enacting.
+
+    [bold]Directives[/bold]
+
+    "Directives" in your SOP are the "hard-lines" that NT places on you. Disobedience of these Directives may result in a temporary or permanent role ban as well as demotion, dependant on severity and/or frequency.
+
+    [bold]Privileges[/bold]
+
+    "Privileges" in your SOP are the exceptions to space-law and post shift perma brig sentences granted to your assigned role. Misuse of these privileges may result in your demotion or imprisonment.
+
+    [bold]Expectations[/bold]
+
+    "Expectations" in your SOP are your role's expected duties and base-line standards throughout standard operation. Though exceptions are common within emergency scenarios, excessive deviation from these expectations may result in CR1 perma brig sentences (incompetence) as well as demotion.
+
+    [bold]Sanctioned Prerogatives[/bold]
+
+    "Sanctioned Prerogatives" in your SOP are special edicts your role can enact (usually by faxxing CC), and include functions such as: Post Shift Criminal Sentencing, promotions/demotions, Direct Communication with Central Command, Elevated Authority, Execution/DNR orders and Change of local station Space Law.
   </Box>
 </ColorBox>
 
-The [color=#1b67a5][bold]Head of Security[/bold][/color] is permitted to carry their shift-start equipment, but should follow escalation procedures and refrain from using lethals.
+## Head Of Security Standard Operating Procedure
 
-## Green Alert
-1. The Head of Security is permitted to carry out arrests under the same conditions as their Security Officers.
+## Directives
 
-2. The Head of Security is permitted to carry a standard disabler, a flash, a telescopic baton, a flashbang, and the long arm provided in their standard loadout.
-<Box>While permitted to carry their long arm, they should keep it on Stun/Disable.</Box>
+<ColorBox>
+  <Box Orientation="Vertical">
+    [bold]D1 — Departmental Management[/bold]
 
-3. The Head of Security is not obligated to provide a trial, but is encouraged to allow legal representation should the suspect request it. This only applies to Capital Crimes.
+    maintain operational readiness, organisation and discipline throughout the Security Department, ensuring all personnel are fulfilling their assigned duties.
 
-4. The Head of Security may not overrule a Captain/Nanotrasen Representative, unless their decisions are blatantly breaking Standard Operating Procedure and/or Space Law. In which case Central Command is to be contacted as well.
+    [bold]D2 — Station Security[/bold]
 
-5. The Head of Security must follow the same guidelines as the Warden for Armory equipment, portable flashers and deployable barriers.
+    oversee station-wide security operations, coordinate responses to threats and ensure appropriate security measures are maintained during all alert levels.
 
-6. The Head of Security is not permitted to collect equipment from the Armory to carry on their person.
+    [bold]D3 — Personnel Oversight/bold]
 
-7. The Head of Security is permitted to either use their regular coat, or armored trenchcoat.
+    oversee Security personnel, ensure proper training and conduct, address departmental misconduct and maintain appropriate staffing and assignments.
+  </Box>
+</ColorBox>
 
-8. The Head of Security is permitted to wear their unique gas mask.
+## Privileges
 
-9. The Head of Security may not overrule established sentences, unless further evidence is brought to light or the prisoner in question attempts to escape.
+<ColorBox>
+  <Box Orientation="Vertical">
+    [bold]P1 — Departmental Authority[/bold]
 
-10. The Head of Security must follow the same guidelines as Security Officers for attire, with the exception that their own assigned attire is also acceptable for any of the attire mentioned for Security Officers.
+    During standard operation full authority over the Security Department is granted, only answering to the Captain and Central Command. - the RedSightOverseer may elevate their authority beyond the Head of Security through their Sanctioned Prerogatives.
 
-11. The Head of Security should evaluate [textlink="Permanent Brig Prisoners" link="Multi Round Perma SOP"] and optionally grant parole based on behavior and crime severity, by following the appropriate [textlink="procedures" link="SpaceLawPermaBrigRules"].
+    [bold]P2 — Sentencing Authority[/bold]
 
-12. The Head of Security may not parole criminally insane individuals, unless rehabilitation is proven by the psychologist or CMO.
+    Full control of criminal sentencing under standard operation. - All sentencing queries should go through the Head Of Security or elevated to Captain or the RedSightOverseer as needed.
 
-## Blue Alert
-1. All Guidelines carry over from [color=#388c34]Green Alert[/color].
-<Box>The exception being that their long arm may now be used in lethal mode if needed.</Box>
+    [bold]P3 — Reduced Escalation Requirements[/bold]
 
-## Red Alert
-1. All Guidelines carry over from [color=#388c34]Green Alert[/color] and [color=#1b67a5]Blue Alert[/color].
+    Reduction in escalation requirements within the security department. Hostile action performed within security can grant a valid DNR authorisation.
 
-2. The Head of Security is required to make a Station Announcement regarding the nature of the confirmed threat that caused [color=#ba292c]Red Alert[/color].
-<Box>The Captain may perform this duty in the place of the Head of Security.</Box>
+    [bold]P4 — Long-Arm Restrictions[/bold]
 
-3. The Head of Security may also wear their hardsuit if necessary.
+    Exception of alert-level-based long-arm restrictions.
+
+    [bold]P5 — Armory Control[/bold]
+
+    Full control over armory and all its equipment, able to deploy any equipment stored within it as needed and permitted under departmental procedure.
+  </Box>
+</ColorBox>
+
+## Expectations
+
+<ColorBox>
+  <Box Orientation="Vertical">
+    [bold]E1 — Leadership and Conduct[/bold]
+
+    Maintain professional leadership, demonstrate sound judgement and ensure Security personnel uphold departmental standards and Nanotrasen Regulations.
+
+    [bold]E2 — Training and Guidance[/bold]
+
+    Provide training and advice to the security department as a whole, assuring good standards and competency.
+
+    Failure to correct improper behaviour within the security department may lead to punishment falling upon [color=#ba292c][bold]Warden[/bold][/color].
+
+    [bold]E3 — Station Protection[/bold]
+
+    Prioritise the safety and security of the station and its occupants, ensuring threats are appropriately addressed and Security resources are allocated effectively.
+
+  </Box>
+</ColorBox>
+
+## Sanctioned Prerogatives
+
+<ColorBox>
+  <Box Orientation="Vertical">
+    [bold]SP1 — DNR and Execution Authorisation[/bold]
+
+    The Head of Security may authorise DNR orders and executions in accordance with applicable departmental regulations and escalation requirements. - the DNR should be faxed when possible to Central Command.
+
+    [bold]SP2 — Local Space Law Amemdment Request[/bold]
+
+    The Head of Security may directly communicate with Central Command and request amendments to local Space Law and Security procedures. - subject to appropriate authorisation.
+
+    [bold]SP3 — Station Threat Emergency Justification[/bold]
+
+    All security personel are authorised to act as required to save the station from a catastophic threat, temporarily suspending SOP and in extreme cases Space-Law restrictions on actions or contraband useage. - Use of this prerogative will require an after action report on space law violations commited in the defence of station.
+  
+    [bold]SP4 — Castle Procedure[/bold]
+
+    In a time of crisis the Head Of Security may choose to abandond the rest of the station and focus purely on defending the Bridge, Vault and Security Department. - This should be used in situations where defending the station as a whole isn't possible, or if the crew itself are the threat.
+
+  </Box>
+</ColorBox>
 
 </Document>

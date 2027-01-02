@@ -3,41 +3,105 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 -->
 
 <Document>
-# Cadet SOP
+# Security Officer SOP
 
 <ColorBox>
-  <Box>
-    Your Standard Operating Procedure (SOP) is the defined Directives, Privileges & Expectations your position on the station is accompanied with, As well as any Sanctioned Prerogatives you may be capable of enacting.
+  <Box Orientation="Vertical">
+    [bold]Purpose of this SOP[/bold]
+
+    Your Standard Operating Procedure (SOP) is the defined Directives, Privileges & Expectations your position on the station is accompanied with, as well as any Sanctioned Prerogatives you may be capable of enacting.
+
+    [bold]Directives[/bold]
 
     "Directives" in your SOP are the "hard-lines" that NT places on you. Disobedience of these Directives may result in a temporary or permanent role ban as well as demotion, dependant on severity and/or frequency.
 
+    [bold]Privileges[/bold]
+
     "Privileges" in your SOP are the exceptions to space-law and post shift perma brig sentences granted to your assigned role. Misuse of these privileges may result in your demotion or imprisonment.
 
-    "Expectations" in your SOP are your role's expected duties and base-line standards throughout standard operation. Though exceptions are common within emergency scenarios, excessive deviation from these expectations may result in CR1 perma brig sentences(incompetence) as well as demotion.
+    [bold]Expectations[/bold]
 
-    "Sanctioned Prerogatives" in your SOP are special edicts your role can enact (Usually by faxxing CC), and include functions such as: Post Shift Criminal Sentencing, promotions/demotions, Direct Communication with Central Command, Elevated Authority, Execution/DNR orders and Change of local station Space Law.
+    "Expectations" in your SOP are your role's expected duties and base-line standards throughout standard operation. Though exceptions are common within emergency scenarios, excessive deviation from these expectations may result in CR1 perma brig sentences (incompetence) as well as demotion.
+
+    [bold]Sanctioned Prerogatives[/bold]
+
+    "Sanctioned Prerogatives" in your SOP are special edicts your role can enact (usually by faxxing CC), and include functions such as: Post Shift Criminal Sentencing, promotions/demotions, Direct Communication with Central Command, Elevated Authority, Execution/DNR orders and Change of local station Space Law.
   </Box>
 </ColorBox>
-## [color=#ba292c][bold]Security Cadet[/bold][/color] Standard Operating Procedure 
 
-## Directives 
-D1: 
-D2:
-D3:
+## Security Officer Standard Operating Procedure
+
+## Directives
+
+<ColorBox>
+  <Box Orientation="Vertical">
+    [bold]D1 — Active Security Operations[/bold]
+
+    Security Officers must actively patrol assigned areas, respond to security incidents, investigate suspicious activity and maintain station security throughout their shift.
+
+    [bold]D2 — Law Enforcement[/bold]
+
+    Security Officers must enforce Space Law, conduct lawful searches and detainments, investigate criminal activity and ensure appropriate procedures are followed.
+
+    [bold]D3 — Departmental Coordination[/bold]
+
+    Security Officers must maintain communication with fellow Security personnel, assist their colleagues when required and report significant incidents or departmental concerns to the Warden, Head of Security or RedSightOverseer.
+  </Box>
+</ColorBox>
 
 ## Privileges
-P1:
-P2:
-P3:
+
+<ColorBox>
+  <Box Orientation="Vertical">
+    [bold]P1 — Law Enforcement Authority[/bold]
+
+    Security Officers are authorised and encouraged to conduct searches, arrests and detainments in accordance with Space Law and departmental procedure.
+
+    [bold]P2 — Sentencing Authority[/bold]
+
+    Security Officers are permitted to issue brig sentences in accordance with established Space Law and sentencing guidelines. - Priority in sentencing is given to Warden/Head of Security.
+
+    [bold]P3 — Operational Authority[/bold]
+
+    Security Officers may independently respond to security threats, coordinate minor security operations and direct Cadets during routine departmental duties.
+  </Box>
+</ColorBox>
 
 ## Expectations
-E1:
-E2:
-E3:
 
-## Sanctioned Prerogatives 
-SP1:
-SP2:
-SP3:
+<ColorBox>
+  <Box Orientation="Vertical">
+    [bold]E1 — Professional Conduct[/bold]
+
+    Maintain professionalism, exercise appropriate restraint and treat station personnel and detainees with basic respect. Unnecessary escalation or abuse of authority is unacceptable.
+
+    [bold]E2 — Proper Law Enforcement[/bold]
+
+    Perform arrests, searches, investigations and brig sentences fairly, reasonably and in accordance with established procedures.
+
+    [bold]E3 — Cadet Guidance and Teamwork[/bold]
+
+    Provide assistance and guidance to Cadets, maintain departmental cooperation and ensure inexperienced personnel are not undertaking duties beyond their competency.
+
+  </Box>
+</ColorBox>
+
+## Sanctioned Prerogatives
+
+<ColorBox>
+  <Box Orientation="Vertical">
+    [bold]SP1 — Sentencing Modification Authority[/bold]
+
+    Security Officers may modify brig sentences outside established departmental guidelines. - This is to allow both lax and more severe sentencing and should be used to reward cooperation and punish resistance, Misuse will lead to punishment.
+
+    [bold]SP2 — Limited Operational Authority[/bold]
+
+    Security Officers may coordinate departmental operations and issue reasonable instructions to Cadets during active duties, provided such instructions do not conflict with superior authority. - This authority extends to providing and enforcing lawful orders to members of command. (Excluding HOS, Captain and CC delegates.)
+
+    [bold]SP3 — Station Threat Emergency Justification[/bold]
+
+    All security personel are authorised to act as required to save the station from a catastophic threat, temporarily suspending SOP and in extreme cases Space-Law restrictions on actions or contraband useage. - Use of this prerogative will require an after action report on space law violations commited in the defence of station.
+  </Box>
+</ColorBox>
 
 </Document>

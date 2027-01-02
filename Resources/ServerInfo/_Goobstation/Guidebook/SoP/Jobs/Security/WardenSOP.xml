@@ -100,15 +100,13 @@ SPDX-License-Identifier: AGPL-3.0-or-later
   <Box Orientation="Vertical">
     [bold]SP1 — Expedited DNR Authorisation[/bold]
 
-    Wardens are permitted to approve DNRs for highly dangerous criminals (brig time 30min+).
-
-    This requires no approval, but the DNR must be faxxed as soon as possible to Central Command.
+    Wardens are permitted to approve DNRs for highly dangerous criminals (brig time 30min+). - This requires no approval, but the DNR must be faxed as soon as possible to Central Command.
 
     [bold]SP2 — Unassigned[/bold]
 
     [bold]SP3 — Station Threat Emergency Justification[/bold]
 
-    All security personel are authorised to act as required to save the station from a catastophic threat, temporarily suspending SOP and in extreme cases Space-Law restrictions on actions or contraband useage.
+    All security personel are authorised to act as required to save the station from a catastophic threat, temporarily suspending SOP and in extreme cases Space-Law restrictions on actions or contraband useage. - Use of this prerogative will require an after action report on space law violations commited in the defence of station.
   </Box>
 </ColorBox>
 
