@@ -6,36 +6,108 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 # Warden SOP
 
 <ColorBox>
-  <Box>
-    Your Standard Operating Procedure (SOP) is the defined Directives, Privileges & Expectations your position on the station is accompanied with, As well as any Sanctioned Prerogatives you may be capable of enacting.
+  <Box Orientation="Vertical">
+    **Purpose of this SOP**
+
+    Your Standard Operating Procedure (SOP) is the defined Directives, Privileges & Expectations your position on the station is accompanied with, as well as any Sanctioned Prerogatives you may be capable of enacting.
+
+    **Directives**
 
     "Directives" in your SOP are the "hard-lines" that NT places on you. Disobedience of these Directives may result in a temporary or permanent role ban as well as demotion, dependant on severity and/or frequency.
 
+    **Privileges**
+
     "Privileges" in your SOP are the exceptions to space-law and post shift perma brig sentences granted to your assigned role. Misuse of these privileges may result in your demotion or imprisonment.
 
-    "Expectations" in your SOP are your role's expected duties and base-line standards throughout standard operation. Though exceptions are common within emergency scenarios, excessive deviation from these expectations may result in CR1 perma brig sentences(incompetence) as well as demotion.
+    **Expectations**
 
-    "Sanctioned Prerogatives" in your SOP are special edicts your role can enact (Usually by faxxing CC), and include functions such as: Post Shift Criminal Sentencing, promotions/demotions, Direct Communication with Central Command, Elevated Authority, Execution/DNR orders and Change of local station Space Law.
+    "Expectations" in your SOP are your role's expected duties and base-line standards throughout standard operation. Though exceptions are common within emergency scenarios, excessive deviation from these expectations may result in CR1 perma brig sentences (incompetence) as well as demotion.
+
+    **Sanctioned Prerogatives**
+
+    "Sanctioned Prerogatives" in your SOP are special edicts your role can enact (usually by faxxing CC), and include functions such as: Post Shift Criminal Sentencing, promotions/demotions, Direct Communication with Central Command, Elevated Authority, Execution/DNR orders and Change of local station Space Law.
   </Box>
 </ColorBox>
-## [color=#ba292c][bold]Warden[/bold][/color] Standard Operating Procedure 
 
-## [bold]Directives.[/bold]
-D1: Assure the security department, detainee's/prisoners and the armory are maintained, secure and safe at all times.
-D2: Assure proper procedure for all parole requests/approvals.
-D3: Properly maintain allocation, stock and use of all armory assets.
+## [color=#ba292c][bold]Warden[/bold][/color] Standard Operating Procedure
 
-## [bold]Privileges.[/bold]
-P1: Exception of alert level based long-arm restrictions.
-P2: Authorisation to override brig sentencing performed by security members below [color=#ba292c][bold]Warden.[/bold][/color]
-P3: Reduction in Escelation requirements within the security department. - Hostile action performed within security can grant a valid DNR authorisation.
+## [bold]Directives[/bold]
 
-## [bold]Expectations.[/bold]
-E1: Maintain order within the security department. - Assuring proper detainment, proper storage of contraband, prevention of theft within the security department.
-E2: Provide training and advice to security officers and cadets to assure good standards. - Failure to correct improper behavior within the security department may lead to punishment falling upon [color=#ba292c][bold]Warden.[/bold][/color]
-E3: Maintain reasonable and justifiable brig sentencing and prisoner treatment. - Failure to properly sentence or improper treatment of prisoners may result in punishment.
+<ColorBox>
+  <Box Orientation="Vertical">
+    **D1 — Department Security**
 
-## [bold]Sanctioned Prerogatives.[/bold]
-SP1: Expedited DNR Authorisation - Wardens are permitted to approve DNR's for highly dangerous criminals. (brig time 30min+) This requires no approval, but the DNR must be faxxed as soon as possible to Central Command. 
-SP2: 
-SP3:
+    Assure the security department, detainees/prisoners and the armory are maintained, secure and safe at all times.
+
+    **D2 — Parole Procedures**
+
+    Assure proper procedure for all parole requests and approvals.
+
+    **D3 — Armory Management**
+
+    Properly maintain allocation, stock and use of all armory assets.
+  </Box>
+</ColorBox>
+
+## [bold]Privileges[/bold]
+
+<ColorBox>
+  <Box Orientation="Vertical">
+    **P1 — Long-Arm Restrictions**
+
+    Exception of alert-level-based long-arm restrictions.
+
+    **P2 — Sentencing Override**
+
+    Authorisation to override brig sentencing performed by security members below [color=#ba292c][bold]Warden[/bold][/color].
+
+    **P3 — Reduced Escalation Requirements**
+
+    Reduction in escalation requirements within the security department. Hostile action performed within security can grant a valid DNR authorisation.
+  </Box>
+</ColorBox>
+
+## [bold]Expectations[/bold]
+
+<ColorBox>
+  <Box Orientation="Vertical">
+    **E1 — Security Department Order**
+
+    Maintain order within the security department.
+
+    This includes:
+    - Assuring proper detainment.
+    - Proper storage of contraband.
+    - Prevention of theft within the security department.
+
+    **E2 — Training and Guidance**
+
+    Provide training and advice to security officers and cadets to assure good standards.
+
+    Failure to correct improper behaviour within the security department may lead to punishment falling upon [color=#ba292c][bold]Warden[/bold][/color].
+
+    **E3 — Sentencing and Prisoner Treatment**
+
+    Maintain reasonable and justifiable brig sentencing and prisoner treatment.
+
+    Failure to properly sentence or improper treatment of prisoners may result in punishment.
+  </Box>
+</ColorBox>
+
+## [bold]Sanctioned Prerogatives[/bold]
+
+<ColorBox>
+  <Box Orientation="Vertical">
+    **SP1 — Expedited DNR Authorisation**
+
+    Wardens are permitted to approve DNRs for highly dangerous criminals (brig time 30min+).
+
+    This requires no approval, but the DNR must be faxxed as soon as possible to Central Command.
+
+    **SP2 — Unassigned**
+
+    **SP3 — Unassigned**
+  </Box>
+</ColorBox>
+
+</Document>
